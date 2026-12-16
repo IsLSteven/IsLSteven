@@ -1,58 +1,37 @@
 <div align="center">
 
-# Luiz Steven Macieira
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a60,100:2563eb&height=170&section=header&text=Luiz%20Steven&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%7C%20Back-end%20%7C%20Applied%20AI&descAlignY=60&descSize=15&animation=fadeIn" />
 
-**Engenharia de Dados | Desenvolvimento Back-end | Inteligência Artificial Aplicada**
-
-Graduando em Ciência da Computação (UNIVASF) focado em arquitetura de dados em nuvem, microsserviços, integrações e soluções com LLMs e RAG.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-steven-0011511ba/)
-[![Email](https://img.shields.io/badge/luizsteven27%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:luizsteven27@gmail.com)
+<a href="https://github.com/IsLSteven">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Engenharia+de+Dados+%26+Google+Cloud;Desenvolvimento+Back-end+%26+Microsservi%C3%A7os;IA+Aplicada%2C+RAG+%26+LLMs+Locais" alt="Typing SVG" />
+</a>
 
 </div>
 
----
+<br/>
 
-### Áreas de Atuação
+- Graduando em Ciência da Computação (UNIVASF)
+- Foco em **Engenharia de Dados**, **Cloud (GCP / BigQuery / Dataform / Kubernetes)** e **Back-end**
+- Desenvolvendo soluções com **IA Local (Ollama, RAG, Fine-tuning e Quantização)**
+- Projetos em destaque: **[New-Gen-Local-AI](https://github.com/IsLSteven/New-Gen-Local-AI)** | **TutorIA (Facepe)** | **ConectaAgro (Prêmio CONNEPI)**
 
-- **Engenharia de Dados & Cloud:** Pipelines ETL, filas de mensageria, modelagem e análise de dados em Google Cloud Platform (BigQuery, Dataform) e orquestração com Kubernetes.
-- **Back-end & Integrações:** Desenvolvimento de microsserviços, APIs, automações e integrações de dados online e offline (e-commerce e captura de eventos via GTM).
-- **IA Aplicada & LLMs Locais:** Arquitetura RAG, fine-tuning, quantização de modelos, engenharia de prompt e desenvolvimento de agentes autônomos e chatbots.
+<br/>
 
----
+<div align="center">
 
-### Stack Principal
+### Tech Stack
 
-**Linguagens & Back-end**
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,nodejs,ts,js,java,postgres,gcp,kubernetes,docker,git,aws,azure&theme=dark&perline=6" />
+</a>
 
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=FFFFFF)
-![PostgreSQL](https://img.shields.io/badge/SQL%20%2F%20PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+<br/><br/>
 
-**Dados, Cloud & Infraestrutura**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-steven-0011511ba/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizsteven27@gmail.com)
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-161B22?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
-![BigQuery](https://img.shields.io/badge/BigQuery-161B22?style=for-the-badge&logo=googlebigquery&logoColor=669DF6)
-![Dataform](https://img.shields.io/badge/Dataform-161B22?style=for-the-badge&logoColor=FFFFFF)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-161B22?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
-![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
+<br/>
 
-**Inteligência Artificial**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1f3a60,100:0d1117&height=80&section=footer" />
 
-![RAG](https://img.shields.io/badge/RAG-161B22?style=for-the-badge&logoColor=FFFFFF)
-![Ollama](https://img.shields.io/badge/Ollama-161B22?style=for-the-badge&logoColor=FFFFFF)
-![Fine-Tuning](https://img.shields.io/badge/Fine--Tuning-161B22?style=for-the-badge&logoColor=FFFFFF)
-![Quantizacao](https://img.shields.io/badge/Quantiza%C3%A7%C3%A3o-161B22?style=for-the-badge&logoColor=FFFFFF)
-![Google Gemini](https://img.shields.io/badge/Gemini%20API-161B22?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
-
----
-
-### Projetos em Destaque
-
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| **[New-Gen-Local-AI](https://github.com/IsLSteven/New-Gen-Local-AI)** | Agente autônomo de engenharia de software projetado para execução local em hardware doméstico, sem dependência de APIs externas.
+</div>
